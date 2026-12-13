@@ -23,6 +23,12 @@ The KSh 500 seller listing fee is one-time and grants unlimited listings. Seller
 
 Without Supabase credentials the app runs in read-only preview mode with sample products. Authentication and database writes require project credentials.
 
+## Public preview
+
+GitHub Pages deployment is configured to publish from the `main` branch after each push. Once the first Pages workflow completes, open:
+
+https://nik90-niko.github.io/chapia-marketplace/
+
 ## Supabase setup
 
 Create a Supabase project, then configure:
