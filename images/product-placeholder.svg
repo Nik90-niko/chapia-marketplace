@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#f0f3e9"/>
+      <stop offset="1" stop-color="#dce8d9"/>
+    </linearGradient>
+    <linearGradient id="bag" x2="0" y2="1">
+      <stop stop-color="#c89361"/>
+      <stop offset="1" stop-color="#aa704b"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="860" fill="url(#bg)"/>
+  <circle cx="542" cy="170" r="115" fill="#d0dfc8" opacity=".8"/>
+  <path d="M0 654c160-74 337-44 720-111v317H0z" fill="#e4e9dc"/>
+  <ellipse cx="367" cy="678" rx="233" ry="38" fill="#7e8d70" opacity=".15"/>
+  <path d="M215 378h300l-25 281H240z" fill="url(#bag)"/>
+  <path d="M284 389v-89a82 82 0 0 1 162 0v89" fill="none" stroke="#8e633f" stroke-width="21" stroke-linecap="round"/>
+  <path d="M251 434h227" stroke="#d7ae7d" stroke-width="5" opacity=".7"/>
+  <path d="M312 518c40-47 83-47 123 0-40 48-83 48-123 0Z" fill="#ebd5b6" opacity=".85"/>
+  <path d="M374 482v73" stroke="#ba8b5a" stroke-width="4" opacity=".7"/>
+  <path d="M114 598c12-71 39-126 82-168-5 67-22 123-64 176" fill="#78926e"/>
+  <path d="M117 605c-27-48-36-95-26-145 31 44 45 87 36 137" fill="#8ca47d"/>
+  <path d="M560 616c-8-64-31-114-70-151 1 61 15 111 53 161" fill="#78926e"/>
+  <path d="M568 625c25-41 34-82 29-126-29 37-43 75-38 117" fill="#91a984"/>
+  <text x="360" y="766" text-anchor="middle" fill="#71826e" font-family="sans-serif" font-size="18" letter-spacing="5">A GOOD FIND</text>
+</svg>
